@@ -1,6 +1,3 @@
-// manifest.json
-// Paul Rawson
-
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.19/MicrosoftTeams.schema.json",
   "manifestVersion": "1.19",
@@ -8,9 +5,9 @@
   "id": "8cbfbc2d-8427-46b4-bb14-1d120751ecce",
   "developer": {
     "name": "P3C Technologies LLC",
-    "websiteUrl": "https://paul-p3ctech.github.io/p3c-teams-app/",
-    "privacyUrl": "https://paul-p3ctech.github.io/p3c-teams-app/index.html",
-    "termsOfUseUrl": "https://paul-p3ctech.github.io/p3c-teams-app/index.html"
+    "websiteUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/",
+    "privacyUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/index.html",
+    "termsOfUseUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/index.html"
   },
   "name": {
     "short": "P3C Support",
@@ -29,8 +26,8 @@
     {
       "entityId": "home",
       "name": "Home",
-      "contentUrl": "https://paul-p3ctech.github.io/p3c-teams-app/index.html",
-      "websiteUrl": "https://paul-p3ctech.github.io/p3c-teams-app/index.html",
+      "contentUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/index.html",
+      "websiteUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/index.html",
       "scopes": ["personal"]
     }
   ],
