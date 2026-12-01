@@ -5,15 +5,9 @@
   "id": "8cbfbc2d-8427-46b4-bb14-1d120751ecce",
   "developer": {
     "name": "P3C Technologies LLC",
-<<<<<<< HEAD
     "websiteUrl": "https://paul-p3ctech.github.io/p3c-teams-app/",
     "privacyUrl": "https://paul-p3ctech.github.io/p3c-teams-app/index.html",
     "termsOfUseUrl": "https://paul-p3ctech.github.io/p3c-teams-app/index.html"
-=======
-    "websiteUrl": "https://YOUR-HOST-HERE",
-    "privacyUrl": "https://YOUR-HOST-HERE/privacy",
-    "termsOfUseUrl": "https://YOUR-HOST-HERE/terms"
->>>>>>> 7c68faf1536cc8a39a9fff61f6c2476e99d5fb30
   },
   "name": {
     "short": "P3C Support",
@@ -32,24 +26,11 @@
     {
       "entityId": "home",
       "name": "Home",
-<<<<<<< HEAD
       "contentUrl": "https://paul-p3ctech.github.io/p3c-teams-app/index.html",
       "websiteUrl": "https://paul-p3ctech.github.io/p3c-teams-app/index.html",
-=======
-      "contentUrl": "https://YOUR-HOST-HERE/index.html",
-      "websiteUrl": "https://YOUR-HOST-HERE/index.html",
-      "scopes": ["personal"]
-    },
-    {
-      "entityId": "about",
->>>>>>> 7c68faf1536cc8a39a9fff61f6c2476e99d5fb30
       "scopes": ["personal"]
     }
   ],
   "permissions": ["identity"],
-<<<<<<< HEAD
   "validDomains": ["paul-p3ctech.github.io"]
-=======
-  "validDomains": ["YOUR-HOST-HERE"]
->>>>>>> 7c68faf1536cc8a39a9fff61f6c2476e99d5fb30
 }
