@@ -1,9 +1,15 @@
 <!DOCTYPE html>
+<<<<<<< HEAD
+=======
+<!-- index.html — P3C Teams app home tab
+     Paul Rawson -->
+>>>>>>> 78eca82d31c0891abc081473085a1518d4651290
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>P3C Support</title>
+<<<<<<< HEAD
   <script src="https://cdn.jsdelivr.net/npm/@microsoft/teams-js@2.58.0/dist/umd/MicrosoftTeams.min.js"></script>
   <style>
     :root { --bg:#ffffff; --text:#1f1d3d; --muted:#5b5a72; --brand:#2E2A75; }
@@ -34,5 +40,54 @@
       ctx.textContent = "Open this page inside Teams to see your account details.";
     });
   </script>
+=======
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@microsoft/teams-js@2.58.0/dist/umd/MicrosoftTeams.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <div class="top">
+      <img src="color.png" alt="">
+      <div>
+        <h1>P3C Technologies Support</h1>
+        <p id="greeting">How can we help?</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <a class="card" data-link="supportPortal" target="_blank" rel="noopener">
+        <span class="icon">🎫</span>
+        <h2>Support portal</h2>
+        <p>Open a new ticket or check on an existing one.</p>
+        <span class="card-note">Opens in your browser ↗</span>
+      </a>
+
+      <a class="card" href="videos.html">
+        <span class="icon">▶️</span>
+        <h2>Onboarding videos</h2>
+        <p>Short guides to getting started with P3C.</p>
+        <span class="card-note">Watch here →</span>
+      </a>
+
+      <a class="card" data-link="verifyTech" target="_blank" rel="noopener">
+        <span class="icon">🛡️</span>
+        <h2>Verify a technician</h2>
+        <p>Make sure the person contacting you really works for P3C.</p>
+        <span class="card-note">Opens in your browser ↗</span>
+      </a>
+
+      <a class="card" data-link="website" target="_blank" rel="noopener">
+        <span class="icon">🌐</span>
+        <h2>P3C website</h2>
+        <p>Our services, news, and contact information.</p>
+        <span class="card-note">Opens in your browser ↗</span>
+      </a>
+    </div>
+
+    <footer>Tenant: <code id="tenant">—</code></footer>
+  </main>
+>>>>>>> 78eca82d31c0891abc081473085a1518d4651290
 </body>
 </html>
