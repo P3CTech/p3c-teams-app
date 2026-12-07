@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- videos.html — onboarding videos tab
+     Paul Rawson -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Onboarding Videos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@microsoft/teams-js@2.58.0/dist/umd/MicrosoftTeams.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">← Home</a>
+    <div class="top">
+      <img src="color.png" alt="">
+      <div>
+        <h1>Onboarding videos</h1>
+        <p>Short guides to getting started with P3C.</p>
+      </div>
+    </div>
+    <div id="list"></div>
+  </main>
+  <script>
+    // Turns a YouTube link into an embeddable player address. Returns null for other links.
+    function youtubeEmbed(url) {
+      const m = url.match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/);
+      return m ? "https://www.youtube-nocookie.com/embed/" + m[1] : null;
+    }
+
+    const list = document.getElementById("list");
+    const videos = P3C_CONFIG.videos;
+
+    if (!videos.length) {
+      list.innerHTML = '<p class="empty">Videos are on the way. Check back soon.</p>';
+    }
+
+    videos.forEach(v => {
+      const box = document.createElement("section");
+      box.className = "video";
+      const h = document.createElement("h2"); h.textContent = v.title;
+      const p = document.createElement("p"); p.textContent = v.description || "";
+      box.append(h, p);
+
+      const embed = youtubeEmbed(v.url);
+      if (embed) {
+        const frame = document.createElement("div"); frame.className = "frame";
+        frame.innerHTML = '<iframe allowfullscreen allow="encrypted-media; picture-in-picture"></iframe>';
+        frame.firstChild.src = embed;
+        frame.firstChild.title = v.title;
+        box.append(frame);
+      } else {
+        const a = document.createElement("a");
+        a.href = v.url; a.target = "_blank"; a.rel = "noopener";
+        a.className = "card-note"; a.textContent = "Watch in your browser ↗";
+        box.append(a);
+      }
+      list.append(box);
+    });
+  </script>
+</body>
+</html>

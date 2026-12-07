@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.19/MicrosoftTeams.schema.json",
   "manifestVersion": "1.19",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "id": "8cbfbc2d-8427-46b4-bb14-1d120751ecce",
   "developer": {
     "name": "P3C Technologies LLC",
@@ -29,8 +29,15 @@
       "contentUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/index.html",
       "websiteUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/index.html",
       "scopes": ["personal"]
+    },
+    {
+      "entityId": "videos",
+      "name": "Videos",
+      "contentUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/videos.html",
+      "websiteUrl": "https://paul-p3ctech.github.io/p3c-teams-app-index/videos.html",
+      "scopes": ["personal"]
     }
   ],
   "permissions": ["identity"],
-  "validDomains": ["paul-p3ctech.github.io"]
+  "validDomains": ["paul-p3ctech.github.io", "www.youtube-nocookie.com"]
 }
