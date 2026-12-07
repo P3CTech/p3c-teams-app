@@ -57,9 +57,69 @@ function p3cRenderCards() {
   });
 }
 
-// Runs on every page: builds cards, connects to Teams, greets the user.
+// Pulls the 11-character video ID out of any YouTube link (watch, youtu.be,
+// shorts or embed). Tracking extras like ?si=... are ignored.
+function youtubeId(url) {
+  const m = url.match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([\w-]{11})/);
+  return m ? m[1] : null;
+}
+
+// Builds the video list from P3C_CONFIG.videos into #videos.
+function p3cRenderVideos() {
+  const list = document.getElementById("videos");
+  if (!list) return;
+  const videos = P3C_CONFIG.videos || [];
+
+  if (!videos.length) {
+    const empty = document.createElement("p");
+    empty.className = "empty";
+    empty.textContent = "Videos are on the way. Check back soon.";
+    list.append(empty);
+    return;
+  }
+
+  videos.forEach(v => {
+    const box = document.createElement("section");
+    box.className = "video";
+
+    const h = document.createElement("h2"); h.textContent = v.title;
+    box.append(h);
+    if (v.description) {
+      const p = document.createElement("p"); p.textContent = v.description;
+      box.append(p);
+    }
+
+    const id = youtubeId(v.url);
+    if (id) {
+      const frame = document.createElement("div");
+      frame.className = "frame";
+      const iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + id + "?rel=0";
+      iframe.title = v.title;
+      iframe.loading = "lazy";
+      iframe.allowFullscreen = true;
+      iframe.allow = "encrypted-media; picture-in-picture; fullscreen";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.append(iframe);
+      box.append(frame);
+    }
+
+    // Backup link in case the player is blocked on a client's network.
+    const link = document.createElement("a");
+    link.className = "video-link";
+    link.href = id ? "https://www.youtube.com/watch?v=" + id : v.url;
+    link.target = "_blank"; link.rel = "noopener";
+    link.textContent = id ? "Watch on YouTube ↗" : "Watch in your browser ↗";
+    box.append(link);
+
+    list.append(box);
+  });
+}
+
+// Runs on every page: builds cards and videos, connects to Teams, greets the user.
 async function p3cStart() {
   p3cRenderCards();
+  p3cRenderVideos();
   try {
     await microsoftTeams.app.initialize();
     p3cInTeams = true;

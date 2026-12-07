@@ -35,8 +35,18 @@ const P3C_CONFIG = {
     }
   ],
 
-  // Onboarding videos. YouTube links play inside Teams; other links open in the browser.
+  // Onboarding videos, in display order.
+  // YouTube links play inside the app. Any other link opens in the browser.
   videos: [
-    // { title: "Welcome to P3C", description: "Who we are and how to reach us.", url: "https://www.youtube.com/watch?v=XXXXXXXXXXX" },
+    {
+      title: "Using Mesh Email Security",
+      description: "How Mesh protects your inbox and what to do with quarantined or flagged email.",
+      url: "https://youtu.be/cvGzZx4x2NE"
+    },
+    {
+      title: "Intro to the security training portal",
+      description: "How to sign in to the training portal and complete your assigned lessons.",
+      url: "https://youtu.be/ELSmTbZ1C6A"
+    }
   ]
 };
