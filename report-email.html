@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!-- report-email.html — how to report a suspicious email
+     Paul Rawson -->
+<html lang="en">
+<head>
+  <title>Report a Suspicious Email</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@microsoft/teams-js@2.58.0/dist/umd/MicrosoftTeams.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">← Home</a>
+    <header class="top">
+      <img src="color.png" alt="">
+      <div>
+        <h1>Report a suspicious email</h1>
+        <p>Not sure about an email? Send it to us. We'd rather check a safe one than miss a bad one.</p>
+      </div>
+    </header>
+
+    <div class="callout">
+      <strong>Before anything else:</strong> don't click links, open attachments, or reply to the email.
+    </div>
+
+    <section class="panel">
+      <h2>Outlook (Microsoft 365)</h2>
+      <p class="lead">Use the <strong>Catch Phish</strong> button to send it straight to P3C.</p>
+      <ol class="steps">
+        <li>Click the suspicious email once to select it. You don't need to open it.</li>
+        <li>
+          Find the <strong>Catch Phish</strong> button:
+          <ul>
+            <li><strong>Classic Outlook:</strong> on the Home ribbon at the top.</li>
+            <li><strong>New Outlook or Outlook on the web:</strong> open the email, click the <strong>⋯</strong> (three dots) at the top right of the message, then choose <strong>Apps</strong> → <strong>Catch Phish</strong>.</li>
+          </ul>
+        </li>
+        <li>Follow the prompt to report the email. It's sent to P3C for review.</li>
+      </ol>
+      <p class="small">Don't see the button? Use the steps below for other email instead, and let us know so we can add it for you.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Gmail or other email</h2>
+      <ol class="steps">
+        <li>
+          Take a screenshot of the email, making sure the sender's address is visible:
+          <ul>
+            <li><strong>Windows:</strong> press <kbd>Windows</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>, then drag over the email.</li>
+            <li><strong>Mac:</strong> press <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>4</kbd>, then drag over the email.</li>
+          </ul>
+        </li>
+        <li>Start a new email to <a data-fill="supportEmail"></a> and paste the screenshot in.</li>
+        <li>Add a line about why it looked suspicious, then send. This creates a support ticket.</li>
+        <li>Delete the suspicious email once you've sent the report.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Already clicked a link or entered a password?</h2>
+      <p>That's okay, it happens. Call us right away so we can secure your account.</p>
+      <div id="urgent"></div>
+    </section>
+  </main>
+</body>
+</html>

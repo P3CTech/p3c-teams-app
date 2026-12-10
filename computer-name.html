@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- computer-name.html — how to find your computer name
+     Paul Rawson -->
+<html lang="en">
+<head>
+  <title>What's My Computer Name?</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@microsoft/teams-js@2.58.0/dist/umd/MicrosoftTeams.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">← Home</a>
+    <header class="top">
+      <img src="color.png" alt="">
+      <div>
+        <h1>What's my computer name?</h1>
+        <p>Your technician may ask for this to find your computer quickly.</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>Windows 10 and 11</h2>
+      <ol class="steps">
+        <li>Press the <kbd>Windows</kbd> key, type <strong>about</strong>, and press <kbd>Enter</kbd>.</li>
+        <li>The <strong>About</strong> page opens. Your computer name is next to <strong>Device name</strong> near the top.</li>
+      </ol>
+      <p class="small"><strong>Another way:</strong> press <kbd>Windows</kbd> + <kbd>R</kbd>, type <strong>cmd</strong>, press <kbd>Enter</kbd>, then type <strong>hostname</strong> and press <kbd>Enter</kbd>. The name appears on the next line.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Mac</h2>
+      <ol class="steps">
+        <li>Click the <strong>Apple menu</strong> at the top left, then <strong>System Settings</strong>.</li>
+        <li>Click <strong>General</strong>, then <strong>About</strong>.</li>
+        <li>Your computer name is next to <strong>Name</strong> at the top.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Tip</h2>
+      <p>Include your computer name when you open a ticket. It helps us connect to the right machine faster.</p>
+    </section>
+  </main>
+</body>
+</html>

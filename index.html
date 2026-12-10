@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <!-- index.html — P3C Teams app home tab
      Paul Rawson
-     Cards are listed in config.js. -->
+     Cards, phone number and client names are in config.js. -->
 <html lang="en">
 <head>
+  <title>P3C Support</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>P3C Support</title>
   <link rel="stylesheet" href="styles.css">
   <script src="https://cdn.jsdelivr.net/npm/@microsoft/teams-js@2.58.0/dist/umd/MicrosoftTeams.min.js"></script>
   <script src="config.js"></script>
@@ -17,12 +17,16 @@
     <header class="top">
       <img src="color.png" alt="">
       <div>
-        <h1>P3C Technologies Support</h1>
-        <p id="greeting">How can we help?</p>
+        <h1 id="welcome">Welcome</h1>
+        <p>P3C Technologies support. How can we help?</p>
       </div>
     </header>
 
+    <div id="urgent"></div>
+
     <nav id="cards" class="grid" aria-label="Support options"></nav>
+
+    <footer><a data-fill="website">Visit p3ctech.com ↗</a></footer>
   </main>
 </body>
 </html>

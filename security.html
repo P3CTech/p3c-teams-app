@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- security.html — Security corner
+     Paul Rawson
+     Newsletters load from the P3C website (settings in config.js). -->
+<html lang="en">
+<head>
+  <title>Security Corner</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@microsoft/teams-js@2.58.0/dist/umd/MicrosoftTeams.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">← Home</a>
+    <header class="top">
+      <img src="color.png" alt="">
+      <div>
+        <h1>Security corner</h1>
+        <p>Stay a step ahead of scams and threats.</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>The Friday Firewall</h2>
+      <p class="lead">Our weekly security newsletter: what's going around and how to stay safe.</p>
+      <div id="newsletters" class="news-list"></div>
+      <a id="newsletter-archive" class="text-link">See all issues ↗</a>
+    </section>
+
+    <section class="panel">
+      <h2>Quick safety tips</h2>
+      <ul class="tips">
+        <li><strong>Slow down on urgent requests.</strong> Scammers push you to act fast, like "pay this invoice today" or "your account will be closed."</li>
+        <li><strong>Check the sender's actual address,</strong> not just the name shown. A small misspelling is a common trick.</li>
+        <li><strong>Hover before you click.</strong> Rest your mouse on a link to see where it really goes.</li>
+        <li><strong>Never share passwords or MFA codes.</strong> P3C will never ask you for them.</li>
+        <li><strong>Verify payment or bank changes by phone,</strong> using a number you already have, not one from the email.</li>
+        <li><strong>Got a call from "P3C"?</strong> <a href="https://www.p3ctech.com/verify-a-p3c-technician/" target="_blank" rel="noopener">Verify the technician</a> before giving access.</li>
+      </ul>
+    </section>
+
+    <a class="panel panel-link" href="report-email.html">
+      <h2>Think you got a phishing email?</h2>
+      <p>Here's how to report it safely →</p>
+    </a>
+  </main>
+</body>
+</html>
